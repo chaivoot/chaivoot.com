@@ -225,11 +225,11 @@ main { min-height: 70vh; }
   font-size: var(--fs-lg); color: var(--fg-muted);
   line-height: 1.75; margin-bottom: var(--s-7);
 }
-.post-detail .body p { margin: 0 0 var(--s-5); font-size: 16px; line-height: 1.85; }
+.post-detail .body p { margin: 0 0 var(--s-5); font-size: 18px; line-height: 1.85; }
 .post-detail .body h2 { font-size: var(--fs-h2); margin: var(--s-7) 0 var(--s-3); }
 .post-detail .body h3 { font-size: var(--fs-h3); margin: var(--s-6) 0 var(--s-2); }
 .post-detail .body ul, .post-detail .body ol { padding-left: 22px; margin: 0 0 var(--s-5); }
-.post-detail .body li { margin-bottom: var(--s-2); }
+.post-detail .body li { margin-bottom: var(--s-2); font-size: 18px; line-height: 1.85; }
 .post-detail .body blockquote {
   font-family: var(--font-serif); font-style: italic;
   border-left: 2px solid var(--fg); padding-left: var(--s-4);
