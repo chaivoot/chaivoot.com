@@ -99,6 +99,12 @@ tags: ["vitamin D", "longevity", "sunlight", "เทโลเมียร์", "
 
 ---
 
-ถ้าสนใจตรวจค่า vitamin D ในเลือด หรืออยากคุยเรื่อง supplement **D3K2 ที่ร้านของผม** ทักมาทาง LINE ได้ครับ — ไม่มี pitch อะไรทั้งนั้น
+ถ้าสนใจตรวจค่า vitamin D ในเลือด หรืออยากคุยเรื่อง supplement **D3K2 ที่ร้านของผม** สั่งซื้อผ่านลิงก์ด้านล่างได้เลย หรือถ้าอยากถามอะไรก่อนตัดสินใจ ทักทาง LINE ก็ได้
 
-<p><a class="btn btn-line" href="https://line.me/ti/p/zcsfWQiMW4" target="_blank" rel="noopener">แอดไลน์มาถามเรื่อง D3K2 / วิตามินดี →</a><br><small style="color:var(--fg-muted)">อุดหนุนกันตามสะดวก</small></p>
+<p>
+  <a class="btn btn-ig" href="https://th.ashare.me/8IllbEq7" target="_blank" rel="noopener">สั่งซื้อ D3K2 →</a>
+  &nbsp;
+  <a class="btn btn-line" href="https://line.me/ti/p/zcsfWQiMW4" target="_blank" rel="noopener">ถามข้อสงสัยทาง LINE</a>
+  <br>
+  <small style="color:var(--fg-muted)">อุดหนุนกันตามสะดวก / ถามก่อนตัดสินใจก็ได้</small>
+</p>
