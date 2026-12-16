@@ -17,6 +17,24 @@ const { title, description = SITE.description } = Astro.props;
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
+  {/* Self-defending canonical: see BaseLayout for rationale. Duplicated
+      here because CourseLayout doesn't extend BaseLayout. */}
+  <script is:inline>
+    (function () {
+      try {
+        var h = window.location.hostname;
+        if (h === 'chaivoot.com' || h === 'www.chaivoot.com' ||
+            h === 'localhost' || h === '127.0.0.1' ||
+            h.endsWith('.vercel.app')) return;
+        window.location.replace(
+          'https://chaivoot.com' +
+          window.location.pathname +
+          window.location.search +
+          window.location.hash
+        );
+      } catch (e) {}
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <title>{title}</title>
   <meta name="description" content={description} />
