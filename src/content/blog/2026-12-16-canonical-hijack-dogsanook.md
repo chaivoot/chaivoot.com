@@ -15,6 +15,10 @@ tags: ["SEO", "canonical hijack", "content scraping", "DMCA", "Google Search Con
 
 เรื่องนี้เรียกในวงการ SEO ว่า **canonical hijack** ครับ — บันทึกไว้ว่าเจอยังไง สืบยังไง แก้ด้วยอะไรบ้าง
 
+![ผลค้นหาของ Google สำหรับ URL "https://tq88thai.net/" ที่แสดง title "ครูฝึกสุนัข หมาสนุก: รับฝึกสุนัขที่บ้าน กรุงเทพฯ" พร้อม favicon และ description ของ dogsanook.com ทั้งหมด](/blog/2026-12-16-canonical-hijack-google-serp.png)
+
+*ภาพจาก Google — URL เป็น `tq88thai.net` แต่ title, favicon, และ description ทั้งหมดคือของ dogsanook.com*
+
 ## 1. อาการ
 
 อยู่ๆ อันดับคีย์เวิร์ดหลักของ "หน้าแรก" dogsanook.com ร่วงจากที่เคยติดหน้าแรก (~อันดับ 4-6) หล่นไปหน้า 2-3-4 ภายในไม่กี่วัน
