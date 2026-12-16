@@ -58,6 +58,27 @@ const jsonLd = {
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
+  {/* Self-defending canonical: if this page is served from a host that isn't
+      ours or an approved preview/dev host, send the visitor back to chaivoot.com.
+      Defense-in-depth against scrapers that mirror the site on a fresh domain
+      (won't stop Google's bot from indexing a clone — that needs DMCA — but
+      does protect real visitors who land on a mirror). */}
+  <script is:inline>
+    (function () {
+      try {
+        var h = window.location.hostname;
+        if (h === 'chaivoot.com' || h === 'www.chaivoot.com' ||
+            h === 'localhost' || h === '127.0.0.1' ||
+            h.endsWith('.vercel.app')) return;
+        window.location.replace(
+          'https://chaivoot.com' +
+          window.location.pathname +
+          window.location.search +
+          window.location.hash
+        );
+      } catch (e) {}
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="icon" type="image/x-icon" href="/favicon.ico" sizes="any" />
   <title>{title}</title>
