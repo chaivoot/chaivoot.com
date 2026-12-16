@@ -236,6 +236,11 @@ main { min-height: 70vh; }
   margin: var(--s-6) 0; color: var(--fg);
 }
 .post-detail .body img { max-width: 100%; border-radius: var(--r-md); margin: var(--s-6) 0; }
+.post-detail .body a,
+.post-detail .body code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
 .post-detail .body code {
   font-family: var(--font-mono); background: var(--bg-alt);
   padding: 2px 6px; border-radius: var(--r-sm); font-size: 0.92em;
