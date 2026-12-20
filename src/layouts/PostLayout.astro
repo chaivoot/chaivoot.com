@@ -42,7 +42,7 @@ const articleSchema = {
   ...(post.data.tags?.length ? { keywords: post.data.tags.join(', ') } : {}),
 };
 ---
-<BaseLayout title={`${post.data.title} — chaivoot`} description={post.data.excerpt} type="article" schema={[articleSchema]}>
+<BaseLayout title={`${post.data.title} - chaivoot`} description={post.data.excerpt} type="article" schema={[articleSchema]}>
   <a class="back-link" href="/">← กลับไปหน้าบันทึก</a>
   <article class="post-detail fade-in">
     <div class="post-meta">

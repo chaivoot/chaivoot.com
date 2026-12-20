@@ -21,7 +21,7 @@ const plans = [
 <section id="pricing">
   <div class="wrap">
     <div class="section-head" style="text-align: center;">
-      <div class="eyebrow-mono">🎉 รุ่นเปิดตัว — ราคาพิเศษ</div>
+      <div class="eyebrow-mono">🎉 รุ่นเปิดตัว - ราคาพิเศษ</div>
       <h2>เลือกแบบที่เหมาะกับคุณ</h2>
     </div>
     <div class="pricing-grid">
@@ -54,7 +54,7 @@ const plans = [
 
 <script>
   // Plan-aware CTA: stash the chosen plan so RegisterForm picks it up
-  // on mount. sessionStorage clears when the tab closes — never leaks
+  // on mount. sessionStorage clears when the tab closes - never leaks
   // between sessions. RegisterForm consumes (removes) the key after
   // reading so a fresh visit to /ai-course#register defaults to group.
   document.querySelectorAll<HTMLAnchorElement>('.plan-cta[data-plan]').forEach((el) => {

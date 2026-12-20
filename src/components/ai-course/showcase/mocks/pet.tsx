@@ -104,7 +104,7 @@ function ProfileView({ pet }: { pet: Pet }) {
           <span className="mock-ring-big">{der.toLocaleString()}</span>
           <span className="mock-ring-label">kcal / วัน</span>
         </Ring>
-        <span className="mock-zone-tag mock-zone-tag--accent">DER — พลังงานที่ควรได้รับ</span>
+        <span className="mock-zone-tag mock-zone-tag--accent">DER - พลังงานที่ควรได้รับ</span>
       </div>
 
       <div className="mock-tile-row">

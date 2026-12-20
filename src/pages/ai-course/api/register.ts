@@ -1,6 +1,6 @@
 // POST /ai-course/api/register
 // Accepts form submission, validates, inserts into course_registrations,
-// then fires a Resend email notification. Email is a soft signal —
+// then fires a Resend email notification. Email is a soft signal -
 // Supabase is the authoritative record, so we never fail the response
 // because of an email error.
 
@@ -55,7 +55,7 @@ export const POST: APIRoute = async ({ request }) => {
       return json({ ok: false, error: 'db_error', detail: dbError.message }, 500);
     }
 
-    // Email notification — soft fail. The registration is already
+    // Email notification - soft fail. The registration is already
     // saved; a missing API key or Resend outage shouldn't bounce the
     // user's form submission.
     try {

@@ -2,9 +2,9 @@
 // visitors must accept the friend request before chatting.
 export const SITE = {
   title: 'บันทึกของชายวัย 50 กับหมา 1 ตัว ที่สนใจ Longevity และ AI',
-  description: 'รวมบันทึกและบทความจากประสบการณ์จริงของชัยวุฒิ — AI & เทคโนโลยี, ธุรกิจ Amway, Longevity และการเลี้ยงหมา',
+  description: 'รวมบันทึกและบทความจากประสบการณ์จริงของชัยวุฒิ - AI & เทคโนโลยี, ธุรกิจ Amway, Longevity และการเลี้ยงหมา',
   authorName: 'ชัยวุฒิ',
-  authorBio: 'บันทึกของผู้ชายวัย 50 — ธุรกิจ Longevity และมอมแมม',
+  authorBio: 'บันทึกของผู้ชายวัย 50 - ธุรกิจ Longevity และมอมแมม',
   copyrightLine: '© 2026 · บันทึกของชัยวุฒิ',
   lineUrl: 'https://line.me/ti/p/zcsfWQiMW4',
   // LINE Official Account add-friend URL used on /ai-course. Kept separate
@@ -17,7 +17,7 @@ export const SITE = {
   // link). Added to schema.org `sameAs`.
   googleMapsUrl: 'https://maps.app.goo.gl/BzLoBBvxahDDGCZj7',
   // Approximate, city-level location for schema.org Person (no exact
-  // street address) — helps search engines disambiguate the entity.
+  // street address) - helps search engines disambiguate the entity.
   addressLocality: 'กรุงเทพมหานคร',
   addressCountry:  'TH',
   // Google Analytics 4 Measurement ID. '' disables GA.

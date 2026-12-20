@@ -1,4 +1,4 @@
-// Pillar metadata — single source of truth.
+// Pillar metadata - single source of truth.
 // Add/edit a pillar here and every page picks it up.
 
 export type PillarId = 'ai' | 'amway' | 'longevity' | 'dogs';
@@ -21,7 +21,7 @@ export const PILLARS: Record<PillarId, {
     wash: '#E8EEF5',
     deep: '#2C4A78',
     desc: 'มุมมองการทำธุรกิจ บทเรียนจากการบริหาร และวิธีใช้ AI/เทคโนโลยีให้ทำงานแทนเรา',
-    long: 'บันทึกเรื่องธุรกิจ การบริหารทีม และการใช้ AI/เครื่องมือให้ขยายเวลาและความสามารถ — มุมมองของคนที่ทำจริง เจอปัญหาจริง และยังเรียนรู้อยู่ทุกวัน',
+    long: 'บันทึกเรื่องธุรกิจ การบริหารทีม และการใช้ AI/เครื่องมือให้ขยายเวลาและความสามารถ - มุมมองของคนที่ทำจริง เจอปัญหาจริง และยังเรียนรู้อยู่ทุกวัน',
   },
   amway: {
     id: 'amway',
@@ -31,7 +31,7 @@ export const PILLARS: Record<PillarId, {
     wash: '#ECEAF1',
     deep: '#3D3B5C',
     desc: 'โอกาส มุมมอง และคนที่ผมเจอระหว่างทาง',
-    long: 'ที่นี่ผมเก็บบันทึกเรื่องธุรกิจ Amway — ไม่ใช่การชวนสมัคร แต่เป็นมุมมองของคนที่ทำมาหลายปี เจอคนหลายแบบ และยังเรียนรู้อยู่ทุกวัน',
+    long: 'ที่นี่ผมเก็บบันทึกเรื่องธุรกิจ Amway - ไม่ใช่การชวนสมัคร แต่เป็นมุมมองของคนที่ทำมาหลายปี เจอคนหลายแบบ และยังเรียนรู้อยู่ทุกวัน',
   },
   longevity: {
     id: 'longevity',
@@ -40,7 +40,7 @@ export const PILLARS: Record<PillarId, {
     ink:  '#647C66',
     wash: '#ECEFE9',
     deep: '#3F5142',
-    desc: 'Longevity — nutrition, lifestyle, mindset เพื่อชีวิตที่มีคุณภาพ',
+    desc: 'Longevity - nutrition, lifestyle, mindset เพื่อชีวิตที่มีคุณภาพ',
     long: 'Longevity สำหรับผมไม่ใช่เรื่องของวิตามินยี่ห้อไหน แต่เป็นเรื่องของวินัยเล็กๆ ที่ทำซ้ำทุกวัน บันทึกที่นี่คือสิ่งที่ผมลองและสิ่งที่ผมเรียนรู้',
   },
   dogs: {
@@ -51,7 +51,7 @@ export const PILLARS: Record<PillarId, {
     wash: '#F2E7DF',
     deep: '#6E3F2A',
     desc: 'Choice-based training และโภชนาการหมา',
-    long: 'มอมแมมเปลี่ยนวิธีที่ผมมองความสัมพันธ์กับสัตว์ — ฝึกแบบ choice-based ไม่ใช่การลงโทษ และอาหารคือเรื่องที่ผมจริงจังจนเริ่ม dogevityfood.com',
+    long: 'มอมแมมเปลี่ยนวิธีที่ผมมองความสัมพันธ์กับสัตว์ - ฝึกแบบ choice-based ไม่ใช่การลงโทษ และอาหารคือเรื่องที่ผมจริงจังจนเริ่ม dogevityfood.com',
   },
 };
 
