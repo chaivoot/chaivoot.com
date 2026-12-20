@@ -102,8 +102,8 @@
   --r-pill: 999px;
 
   /* ---------- LAYOUT ---------- */
-  --w-feed:  720px;
-  --w-body:  580px;
+  --w-feed:  880px;
+  --w-body:  720px;
   --pad-x:   clamp(20px, 5vw, 48px);
 
   /* ---------- MOTION ---------- */
