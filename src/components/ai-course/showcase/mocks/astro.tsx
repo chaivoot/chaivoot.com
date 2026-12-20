@@ -134,7 +134,7 @@ function ReadingView() {
       <div className="mock-banner mock-banner--accent">
         <span className="mock-banner-icon" aria-hidden="true">🔮</span>
         <span className="mock-banner-text">
-          <strong>ดวงประจำเดือน พ.ค. 2026</strong> — ดวงเด่นด้านการงานและความรัก
+          <strong>ดวงประจำเดือน พ.ค. 2026</strong> - ดวงเด่นด้านการงานและความรัก
         </span>
       </div>
 
@@ -147,7 +147,7 @@ function ReadingView() {
         <StarRow label="โชคลาภ"  score={4} note="เลขเด่น 2 · 7 · 9" />
       </div>
 
-      <div className="mock-section-label">ดวงจีน — ปี{ /* placeholder */ }เถาะ</div>
+      <div className="mock-section-label">ดวงจีน - ปี{ /* placeholder */ }เถาะ</div>
       <div className="mock-reading-card">
         <StarRow label="ภาพรวม"   score={4} note="ราบรื่น มีคนช่วยเหลือ" />
         <StarRow label="ทิศมงคล"  score={5} note="ทิศตะวันออกเฉียงเหนือ" />
@@ -185,7 +185,7 @@ const JEWELRY = [
 
 function LuckyView() {
   // Detect today's weekday client-side so the prototype always feels alive.
-  // SSR runs at build time so we defer detection to useEffect — avoids
+  // SSR runs at build time so we defer detection to useEffect - avoids
   // 'วันนี้วัน[stale]' if the build happened on a different day.
   const [todayIdx, setTodayIdx] = useState<number | null>(null);
   useEffect(() => {

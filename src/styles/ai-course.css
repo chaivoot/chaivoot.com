@@ -284,8 +284,8 @@ html[data-accent="pillar"] {
   font-size: 13px; color: var(--fg-muted);
   font-family: var(--font-mono);
 }
-.ai-course-page .demos-note::before { content: '— '; }
-.ai-course-page .demos-note::after  { content: ' —'; }
+.ai-course-page .demos-note::before { content: '- '; }
+.ai-course-page .demos-note::after  { content: ' -'; }
 
 .ai-course-page .demos-more {
   margin-top: var(--s-6); text-align: center;
@@ -664,7 +664,7 @@ html[data-accent="pillar"] {
 .ai-course-page .course-footer .foot-built strong { color: var(--fg-muted); font-weight: 500; }
 
 /* ============================================================ */
-/* SHOWCASE PAGE — /ai-course/showcase                          */
+/* SHOWCASE PAGE - /ai-course/showcase                          */
 /* ============================================================ */
 
 .ai-course-page .showcase-page {
@@ -1250,7 +1250,7 @@ html[data-accent="pillar"] {
 .ai-course-page .mock-btn--full { width: calc(100% - 24px); margin: 4px 12px 8px; }
 
 /* ============================================================ */
-/* PHASE B — Pet / Astro / Elder shared additions               */
+/* PHASE B - Pet / Astro / Elder shared additions               */
 /* ============================================================ */
 
 /* ----- Avatar variants ----- */
@@ -1312,7 +1312,7 @@ html[data-accent="pillar"] {
 .ai-course-page .mock-chart-delta--up { color: #8C4319; }
 
 /* ============================================================ */
-/* PET — vaccine + timeline                                     */
+/* PET - vaccine + timeline                                     */
 /* ============================================================ */
 
 .ai-course-page .mock-vac-badge {
@@ -1363,7 +1363,7 @@ html[data-accent="pillar"] {
 }
 
 /* ============================================================ */
-/* ASTRO — zodiac, stars, color swatches                        */
+/* ASTRO - zodiac, stars, color swatches                        */
 /* ============================================================ */
 
 .ai-course-page .mock-zodiac-hero {
@@ -1518,7 +1518,7 @@ html[data-accent="pillar"] {
 }
 
 /* ============================================================ */
-/* ELDER — chips, summary cards, meds, vitals                   */
+/* ELDER - chips, summary cards, meds, vitals                   */
 /* ============================================================ */
 
 /* ----- Chips ----- */

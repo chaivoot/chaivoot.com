@@ -1,15 +1,15 @@
 // Server-only email notifier. Sends registration alerts via Gmail SMTP.
 //
 // Mirrors supabase.ts patterns: lazy init, runtime env reads, custom
-// error class. Email is treated as a soft signal — the caller in
+// error class. Email is treated as a soft signal - the caller in
 // register.ts wraps notifyRegistration() in try/catch so the form
 // response stays green even if SMTP is misconfigured or down. The
 // authoritative record is always the Supabase row.
 //
 // Why Gmail SMTP (not a third-party API like Resend / Postmark):
-//   1. Notifications go to a personal Gmail anyway — no need for
+//   1. Notifications go to a personal Gmail anyway - no need for
 //      domain verification or a separate service
-//   2. One Google account, one App Password — no monthly free tier
+//   2. One Google account, one App Password - no monthly free tier
 //      to watch
 //   3. Sending from yourself to yourself never hits spam quarantine
 //
@@ -83,10 +83,10 @@ function buildHtml(reg: RegistrationPayload, when: string): string {
   const planLabel = reg.plan === 'private' ? 'เรียนเดี่ยว (Private)' : 'เรียนกลุ่ม (Group)';
   const rows: [string, string][] = [
     ['ชื่อ', reg.name],
-    ['เบอร์โทร', reg.phone || '—'],
-    ['Line ID', reg.line_id || '—'],
-    ['ธุรกิจ', reg.business || '—'],
-    ['อยากทำเว็บแอป', reg.want || '—'],
+    ['เบอร์โทร', reg.phone || '-'],
+    ['Line ID', reg.line_id || '-'],
+    ['ธุรกิจ', reg.business || '-'],
+    ['อยากทำเว็บแอป', reg.want || '-'],
     ['แผน', planLabel],
   ];
   const rowsHtml = rows
@@ -127,14 +127,14 @@ function buildHtml(reg: RegistrationPayload, when: string): string {
 function buildText(reg: RegistrationPayload, when: string): string {
   const planLabel = reg.plan === 'private' ? 'เรียนเดี่ยว (Private)' : 'เรียนกลุ่ม (Group)';
   return [
-    `มีคนสมัครเรียน AI Web App — ${reg.name}`,
+    `มีคนสมัครเรียน AI Web App - ${reg.name}`,
     when,
     '',
     `ชื่อ: ${reg.name}`,
-    `เบอร์โทร: ${reg.phone || '—'}`,
-    `Line ID: ${reg.line_id || '—'}`,
-    `ธุรกิจ: ${reg.business || '—'}`,
-    `อยากทำเว็บแอป: ${reg.want || '—'}`,
+    `เบอร์โทร: ${reg.phone || '-'}`,
+    `Line ID: ${reg.line_id || '-'}`,
+    `ธุรกิจ: ${reg.business || '-'}`,
+    `อยากทำเว็บแอป: ${reg.want || '-'}`,
     `แผน: ${planLabel}`,
     '',
     `ส่งจากแบบฟอร์ม chaivoot.com/ai-course · source: ${reg.source || 'landing'}`,
@@ -154,7 +154,7 @@ export async function notifyRegistration(reg: RegistrationPayload): Promise<void
   await transporter.sendMail({
     from,
     to,
-    subject: `🎓 มีคนสมัครเรียน — ${reg.name}`,
+    subject: `🎓 มีคนสมัครเรียน - ${reg.name}`,
     html: buildHtml(reg, when),
     text: buildText(reg, when),
   });

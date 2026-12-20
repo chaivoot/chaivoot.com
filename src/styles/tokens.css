@@ -1,12 +1,12 @@
 /* ===========================================================
-   Chaivoot Design System — Tokens
+   Chaivoot Design System - Tokens
    colors_and_type.css
 
    Use this file as the single source of truth for low-level
    visual variables. Semantic vars live in the second block.
    =========================================================== */
 
-/* Web fonts — loaded from Google Fonts CDN.
+/* Web fonts - loaded from Google Fonts CDN.
    No local font files needed. If swapping to LINE Seed Sans TH,
    replace this @import and update --font-sans below. */
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap');
@@ -29,22 +29,22 @@
   --border-faint:   #F0EDE7;
   --border-strong:  #D7D4CD;
 
-  /* Pillar accents — muted, dusty, paper-friendly.
+  /* Pillar accents - muted, dusty, paper-friendly.
      Designed to read as "tags / marks of category" not as UI candy.
      `ink` for borders + small text on white. `wash` for chip backgrounds.
      `deep` for text-on-wash combos. */
 
-  /* Pillar 01 — Amway (slate indigo) */
+  /* Pillar 01 - Amway (slate indigo) */
   --p1-ink:         #5E5C82;
   --p1-wash:        #ECEAF1;
   --p1-deep:        #3D3B5C;
 
-  /* Pillar 02 — Longevity (sage) */
+  /* Pillar 02 - Longevity (sage) */
   --p2-ink:         #647C66;
   --p2-wash:        #ECEFE9;
   --p2-deep:        #3F5142;
 
-  /* Pillar 03 — Dogs (terracotta) */
+  /* Pillar 03 - Dogs (terracotta) */
   --p3-ink:         #9F6147;
   --p3-wash:        #F2E7DF;
   --p3-deep:        #6E3F2A;
@@ -54,7 +54,7 @@
   --font-serif:     'IBM Plex Serif', Georgia, serif;
   --font-mono:      'IBM Plex Mono', ui-monospace, Menlo, monospace;
 
-  /* Sizes — body sits at 16px, line-height 1.75 (Thai-friendly) */
+  /* Sizes - body sits at 16px, line-height 1.75 (Thai-friendly) */
   --fs-xxs:    12px;
   --fs-xs:     13px;
   --fs-sm:     14px;
@@ -114,7 +114,7 @@
 }
 
 /* ===========================================================
-   SEMANTIC TYPE — drop these classes on elements to get
+   SEMANTIC TYPE - drop these classes on elements to get
    typographically correct output without thinking about it.
    =========================================================== */
 

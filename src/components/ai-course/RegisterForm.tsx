@@ -30,7 +30,7 @@ export default function RegisterForm({ initialPlan = 'group', lineUrl = '#' }: R
         sessionStorage.removeItem('selectedPlan');
       }
     } catch {
-      /* sessionStorage disabled — fall through to default */
+      /* sessionStorage disabled - fall through to default */
     }
   }, []);
 
@@ -113,12 +113,12 @@ export default function RegisterForm({ initialPlan = 'group', lineUrl = '#' }: R
               <div className="section-head" style={{ textAlign: 'center' }}>
                 <div className="eyebrow-mono">สมัครเรียน</div>
                 <h2>สนใจเรียน ทักมาทาง Line ได้เลย</h2>
-                <p>ผมตอบเอง — เล่ามาคร่าวๆ ว่าธุรกิจคุณเป็นแบบไหน อยากทำเว็บแอปแบบไหน เดี๋ยวคุยกัน</p>
+                <p>ผมตอบเอง - เล่ามาคร่าวๆ ว่าธุรกิจคุณเป็นแบบไหน อยากทำเว็บแอปแบบไหน เดี๋ยวคุยกัน</p>
               </div>
               <div className="form-mode-line">
                 <div className="line-icon-lg">{Ico.line}</div>
                 <h3>คุยกับผู้สอนทาง Line</h3>
-                <p>กดปุ่มข้างล่างเพื่อเพิ่มเพื่อน Line OA — ทีมงานจะติดต่อกลับภายใน 24 ชม.</p>
+                <p>กดปุ่มข้างล่างเพื่อเพิ่มเพื่อน Line OA - ทีมงานจะติดต่อกลับภายใน 24 ชม.</p>
                 <a className="btn btn-line btn-lg" href={lineUrl} target="_blank" rel="noopener" style={{ marginTop: 8 }}>
                   {Ico.line} เพิ่มเพื่อนใน Line Official
                 </a>
@@ -132,7 +132,7 @@ export default function RegisterForm({ initialPlan = 'group', lineUrl = '#' }: R
               <div className="section-head" style={{ textAlign: 'center' }}>
                 <div className="eyebrow-mono">สมัครเรียน</div>
                 <h2>สนใจเรียน ลงทะเบียนเลย</h2>
-                <p>เล่าให้ผมฟังหน่อยว่าคุณทำธุรกิจอะไร อยากสร้างเว็บแอปแบบไหน — ทีมงานจะติดต่อกลับภายใน 24 ชม.</p>
+                <p>เล่าให้ผมฟังหน่อยว่าคุณทำธุรกิจอะไร อยากสร้างเว็บแอปแบบไหน - ทีมงานจะติดต่อกลับภายใน 24 ชม.</p>
               </div>
               <div className="form-wrap">
                 {sent ? (
@@ -143,7 +143,7 @@ export default function RegisterForm({ initialPlan = 'group', lineUrl = '#' }: R
                       </svg>
                     </div>
                     <h3>รับข้อมูลแล้วครับ</h3>
-                    <p>ขอบคุณ {data.name} ที่สนใจ — ทีมงานจะติดต่อกลับภายใน 24 ชั่วโมง ระหว่างนี้ลองทักผมทาง Line ได้เลย</p>
+                    <p>ขอบคุณ {data.name} ที่สนใจ - ทีมงานจะติดต่อกลับภายใน 24 ชั่วโมง ระหว่างนี้ลองทักผมทาง Line ได้เลย</p>
                     <a className="btn btn-line" href={lineUrl} target="_blank" rel="noopener" style={{ marginTop: 12 }}>
                       {Ico.line} เพิ่ม Line OA
                     </a>

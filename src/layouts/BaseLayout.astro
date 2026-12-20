@@ -34,7 +34,7 @@ const person = {
     addressLocality: SITE.addressLocality,
     addressCountry: SITE.addressCountry,
   },
-  // Areas of expertise, sourced from the site's pillars — an E-E-A-T
+  // Areas of expertise, sourced from the site's pillars - an E-E-A-T
   // signal describing what this person writes about.
   knowsAbout: PILLAR_ORDER.map((id) => PILLARS[id].name),
   sameAs: [SITE.fbUrl, SITE.igUrl, SITE.googleMapsUrl],
@@ -61,7 +61,7 @@ const jsonLd = {
   {/* Self-defending canonical: if this page is served from a host that isn't
       ours or an approved preview/dev host, send the visitor back to chaivoot.com.
       Defense-in-depth against scrapers that mirror the site on a fresh domain
-      (won't stop Google's bot from indexing a clone — that needs DMCA — but
+      (won't stop Google's bot from indexing a clone - that needs DMCA - but
       does protect real visitors who land on a mirror). */}
   <script is:inline>
     (function () {

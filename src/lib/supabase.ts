@@ -1,5 +1,5 @@
 // Server-only Supabase client.
-// Uses service_role key — bypasses RLS. Never import from client components.
+// Uses service_role key - bypasses RLS. Never import from client components.
 //
 // Why this file is more than a one-liner:
 //
@@ -7,7 +7,7 @@
 //    non-PUBLIC_ vars can get inlined at build time, baking values in when
 //    the build ran without secrets present. process.env is always runtime.
 //
-// 2. Lazy init — a missing env var or bad config surfaces as a JSON error
+// 2. Lazy init - a missing env var or bad config surfaces as a JSON error
 //    from the API handler instead of crashing the function at module load
 //    (which on Vercel returns an empty 500 with no diagnostic info).
 //

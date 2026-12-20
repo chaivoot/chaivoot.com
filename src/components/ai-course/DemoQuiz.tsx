@@ -5,9 +5,9 @@ type PersonaKey = 'explorer' | 'maker' | 'storyteller' | 'organizer';
 
 const PERSONAS: Record<PersonaKey, { key: PersonaKey; label: string; color: string; emoji: string; tagline: string; rec: string }> = {
   explorer:    { key: 'explorer',    label: 'นักทดลอง',    color: '#E89B4C', emoji: '🧪', tagline: 'ลองก่อน คิดทีหลัง',           rec: 'เริ่มจากเล่น ChatGPT/Claude แบบไม่จำกัด แล้วต่อยอดเป็นเว็บแอปที่ไอเดียดิบๆ ของคุณกลายเป็นจริง' },
-  maker:       { key: 'maker',       label: 'นักสร้าง',     color: '#D4B26A', emoji: '🔨', tagline: 'สร้างของจริงเสมอ',          rec: 'คุณคือคนที่คอร์สนี้ออกแบบมาเพื่อ — จบใน 1 วัน คุณจะมีเว็บแอปแรกขึ้นจริงพร้อมใช้งาน' },
+  maker:       { key: 'maker',       label: 'นักสร้าง',     color: '#D4B26A', emoji: '🔨', tagline: 'สร้างของจริงเสมอ',          rec: 'คุณคือคนที่คอร์สนี้ออกแบบมาเพื่อ - จบใน 1 วัน คุณจะมีเว็บแอปแรกขึ้นจริงพร้อมใช้งาน' },
   storyteller: { key: 'storyteller', label: 'นักเล่าเรื่อง', color: '#B585D8', emoji: '✍️', tagline: 'ทุกอย่างมีเรื่องเล่า',         rec: 'AI ช่วยคุณเขียน content / โพสต์ขาย / เว็บโชว์ผลงาน ได้เร็วกว่าเดิม 10 เท่า' },
-  organizer:   { key: 'organizer',   label: 'นักจัดระบบ',   color: '#6FA5D0', emoji: '📋', tagline: 'ระบบดี ชีวิตดี',             rec: 'เริ่มจากเว็บแอปจัดการงานในร้าน/ออฟฟิศ — ระบบจอง, สะสมแต้ม, dashboard ลูกค้า' },
+  organizer:   { key: 'organizer',   label: 'นักจัดระบบ',   color: '#6FA5D0', emoji: '📋', tagline: 'ระบบดี ชีวิตดี',             rec: 'เริ่มจากเว็บแอปจัดการงานในร้าน/ออฟฟิศ - ระบบจอง, สะสมแต้ม, dashboard ลูกค้า' },
 };
 
 const QUIZ_QS: Array<{ q: string; opts: Array<{ label: string; desc: string; w: [number, number, number, number] }> }> = [
@@ -203,7 +203,7 @@ export default function DemoQuiz() {
 
         {step === 4 && (
           <div style={styles.resWrap}>
-            <div style={styles.resStep}>— ผลลัพธ์ —</div>
+            <div style={styles.resStep}>- ผลลัพธ์ -</div>
             <div style={styles.resTitle}>คุณคือ</div>
             <div style={{ ...styles.resPersona, color: PERSONAS[winner].color }}>
               {PERSONAS[winner].label}

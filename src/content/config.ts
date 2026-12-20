@@ -1,4 +1,4 @@
-// Content schema — one source of truth for what a post must contain.
+// Content schema - one source of truth for what a post must contain.
 // Astro will type-check every .md file against this.
 import { defineCollection, z } from 'astro:content';
 
