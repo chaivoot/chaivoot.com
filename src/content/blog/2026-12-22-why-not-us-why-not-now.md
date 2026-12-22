@@ -1,5 +1,5 @@
 ---
-title: "Why not us, why not now - วลีเดียวที่ผมได้ยิน 2 ครั้ง ห่างกันหลายปี"
+title: "Why not us, why not now - ถ้าไม่ใช่เรา และไม่ใช่ตอนนี้ แล้วใคร เมื่อไหร่"
 date: 2026-12-22
 pillar: amway
 alsoIn: ["ai"]
